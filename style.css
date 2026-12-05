@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #14111f;
+  color: #f2eefc;
+}
+
+/* Navbar */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 18px 40px;
+  background: #1f1833;
+  position: sticky;
+  top: 0;
+}
+
+header h1 {
+  color: #ffc857;
+}
+
+nav a {
+  color: #f2eefc;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #ffc857;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #5b3f9a, #c0397b);
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+/* Genre sections */
+.genre {
+  padding: 40px;
+}
+
+.genre h2 {
+  margin-bottom: 20px;
+  color: #ffc857;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+/* Movie card */
+.card {
+  background: #241d3b;
+  border-radius: 14px;
+  padding: 16px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 200, 87, 0.25);
+}
+
+.poster {
+  height: 180px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 64px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin-bottom: 6px;
+}
+
+.rating {
+  color: #ffc857;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Poster colours */
+.p1  { background: linear-gradient(135deg, #e63946, #6a040f); }
+.p2  { background: linear-gradient(135deg, #1d3557, #457b9d); }
+.p3  { background: linear-gradient(135deg, #f77f00, #d62828); }
+.p4  { background: linear-gradient(135deg, #ffb703, #fb8500); }
+.p5  { background: linear-gradient(135deg, #8ecae6, #219ebc); }
+.p6  { background: linear-gradient(135deg, #52b788, #2d6a4f); }
+.p7  { background: linear-gradient(135deg, #ffafcc, #cdb4db); }
+.p8  { background: linear-gradient(135deg, #2a9d8f, #264653); }
+.p9  { background: linear-gradient(135deg, #e9c46a, #f4a261); }
+.p10 { background: linear-gradient(135deg, #3c096c, #10002b); }
+.p11 { background: linear-gradient(135deg, #495057, #212529); }
+.p12 { background: linear-gradient(135deg, #7209b7, #3a0ca3); }
+
+footer {
+  text-align: center;
+  padding: 24px;
+  background: #1f1833;
+  margin-top: 20px;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  nav a {
+    margin: 0 8px;
+  }
+  .genre {
+    padding: 20px;
+  }
+}
